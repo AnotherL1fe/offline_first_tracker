@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task_Tracker // Neo-Brutalism</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="brutal-header">
+    <h1>TASK_TRACKER.EXE</h1>
+    <div class="header-controls">
+      <div id="netStatus" class="brutal-box status-online">
+        STATUS: ONLINE
+      </div>
+      <div id="queueDisplay" class="brutal-box queue-box" style="display: none;">
+        QUEUE: <span id="queueCount">0</span>
+      </div>
+      <button id="syncBtn" class="brutal-btn btn-yellow">SYNC NOW</button>
+    </div>
+  </header>
+
+  <main class="brutal-container">
+    <section class="brutal-card form-section">
+      <h2>ADD NEW TASK</h2>
+      <form id="taskForm">
+        <input type="text" id="taskTitle" placeholder="ENTER TASK NAME..." required autocomplete="off">
+        <div class="form-bottom">
+          <select id="taskPriority">
+            <option value="normal">NORMAL PRIORITY</option>
+            <option value="high">HIGH PRIORITY !</option>
+          </select>
+          <button type="submit" class="brutal-btn btn-pink">ADD +</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="brutal-card list-section">
+      <div class="list-header">
+        <h2>YOUR TASKS</h2>
+        <span class="count-box" id="taskTotal">0</span>
+      </div>
+      <div id="taskList" class="task-list">
+        <div class="empty-msg">NO TASKS FOUND...</div>
+      </div>
+    </section>
+
+    <section class="brutal-card log-section">
+      <div class="list-header">
+        <h2>SYSTEM LOG</h2>
+        <button id="clearLogBtn" class="brutal-btn btn-small btn-cyan">CLEAR</button>
+      </div>
+      <div id="syncLog" class="log-window">
+        <div class="log-line">> SYSTEM INITIALIZED.</div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
